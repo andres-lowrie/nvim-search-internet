@@ -74,7 +74,7 @@ local word_under_cursor = function()
 end
 
 local selection = function()
-  local input = vim.fn.getreg("*")
+  local input = vim.fn.getreg("+")
   browse(input)
 end
 
