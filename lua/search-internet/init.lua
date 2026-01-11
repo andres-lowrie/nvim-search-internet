@@ -35,6 +35,7 @@ local P = require('for_deving').P
 
 local os_to_cmd = {
   darwin = "open",
+  linux = "open",
 }
 
 local urlEncode = function(s)
